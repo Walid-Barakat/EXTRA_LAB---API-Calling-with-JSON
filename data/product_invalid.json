@@ -1,0 +1,19 @@
+{
+  "name": " ",
+  "price": -5,
+  "currency": "USD",
+  "category": "kitchenware",
+  "condition": "new",
+  "quantity": 0,
+  "description": null,
+  "features": [
+    ""
+  ],
+  "target_audience": "remote workers",
+  "tone": "friendly",
+  "tags": [
+    "desk"
+  ],
+  "discount_price": 10,
+  "unknown_client_field": "this should not be accepted"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Bamboo Desk Organizer",
+  "price": 24.99,
+  "currency": "USD",
+  "category": "home",
+  "condition": "new",
+  "quantity": 50,
+  "description": "A compact bamboo organizer for pens, notes, charging cables, and small office accessories.",
+  "features": [
+    "Made from sustainable bamboo",
+    "Five compartments for office supplies",
+    "Smooth finish for a modern desk setup"
+  ],
+  "target_audience": "remote workers and students",
+  "tone": "friendly",
+  "tags": [
+    "desk",
+    "organizer",
+    "bamboo",
+    "office"
+  ],
+  "additional_info": {
+    "dimensions": "9 x 5 x 4 inches",
+    "warranty": "1 year"
+  },
+  "discount_price": 19.99
+}
